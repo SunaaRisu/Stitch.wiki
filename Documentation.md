@@ -43,21 +43,25 @@ Display display(int width, int height, const char* title);
 ```
 
 <a name='Display-Methods'/>
+
 ### Display Methods
 
 <a name='Display-Clear'/>
+
 #### Clear
 Clears the buffer of the display.
 ```cpp
 void Display::Clear(float red, float green, float blue, float alpha);
 ```
 <a name='Display-Update'/>
+
 #### Update
 Switches buffers and polls for events.
 ```cpp
 void Display::Update();
 ```
 <a name='Display-IsClosed'/>
+
 #### IsClosed
 Checks if the window is closed by the user.
 ```cpp
