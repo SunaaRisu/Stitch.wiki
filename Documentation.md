@@ -1,6 +1,6 @@
 ## Contents
 
-**1. <a href="#Windowing">Windowing</a>**
+1. **<a href="#Windowing">Windowing</a>**
     1.1. <a href="#Create-Display">Create Display</a>
     1.2. <a href="#Display-Methods">Methods</a>
         1.2.1. <a href="#Display-Clear">Clear()</a>
