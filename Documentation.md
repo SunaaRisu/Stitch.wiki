@@ -1,6 +1,11 @@
 ## Contents
 
 1. <a href="#Windowing">Windowing</a>
+1.1 <a href="#Create-Window">Create Window</a>
+1.2 <a href="#Display-Methods">Methods</a>
+1.2.1 <a href="#Display-Clear">Clear()</a>
+1.2.2 <a href="#Display-Update">Update()</a>
+1.2.3 <a href="#Display-IsClosed">IsClosed()</a>
 
 ---
 
@@ -30,21 +35,28 @@ int main() {
 }        
 ```
 
+<a name='Create-Window'/>
 ### Create Display
 ```cpp
 Display display(int width, int height, const char* title);
 ```
-### Display Methodes
+
+<a name='Display-Methods'/>
+### Display Methods
+
+<a name='Display-Clear'/>
 #### Clear
 Clears the buffer of the display.
 ```cpp
 void Display::Clear(float red, float green, float blue, float alpha);
 ```
+<a name='Display-Update'/>
 #### Update
 Switches buffers and polls for events.
 ```cpp
 void Display::Update();
 ```
+<a name='Display-IsClosed'/>
 #### IsClosed
 Checks if the window is closed by the user.
 ```cpp
