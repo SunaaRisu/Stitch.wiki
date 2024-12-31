@@ -36,6 +36,7 @@ int main() {
 ```
 
 <a name='Create-Window'/>
+
 ### Create Display
 ```cpp
 Display display(int width, int height, const char* title);
