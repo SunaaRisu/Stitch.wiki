@@ -1,11 +1,13 @@
 ## Contents
 
 1. **<a href="#Windowing">Windowing</a>**
+<details>
     - <a href="#Create-Display">Create Display</a>
     - <a href="#Display-Methods">Methods</a>
         - <a href="#Display-Clear">Clear()</a>
         - <a href="#Display-Update">Update()</a>
         - <a href="#Display-IsClosed">IsClosed()</a>
+</details>
 
 ---
 
