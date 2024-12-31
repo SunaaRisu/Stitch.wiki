@@ -6,8 +6,6 @@
         1. <a href="#Display-Clear">Clear()</a>
         2. <a href="#Display-Update">Update()</a>
         3. <a href="#Display-IsClosed">IsClosed()</a>
-2. <a href="#Test">Test</a>
-3. <a href="#Test2">Test2</a>
 
 ---
 
