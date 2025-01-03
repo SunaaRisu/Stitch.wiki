@@ -3,14 +3,14 @@
 1. **[Windowing](#Windowing)**
     - [Create Display](#Create-Display)
     - [Methods](#Display-Methods)
-        - [Clear()](#Clear)
-        - [Update()](#Update)
-        - [IsClosed()](#IsClosed)
+        - [Clear()](#display.Clear)
+        - [Update()](#display.Update)
+        - [IsClosed()](#display.IsClosed)
 2. **[Shader](#Shader)**
     - [Create Shader](#Create-Shader)
     - [Methods](#Shader-Methods)
-        - [Bind()](#Bind)
-        - [Update()](#Update)
+        - [Bind()](#shader.Bind)
+        - [Update()](#shader.Update)
 
 <br/>
 <hr style="border:2px solid gray; background-color: gray;">
@@ -48,19 +48,19 @@ Display display(int width, int height, const char* title);
 
 ### Display Methods
 
-#### Clear()
+#### display.Clear()
 Clears the buffer of the display.
 ```cpp
 void Display::Clear(float red, float green, float blue, float alpha);
 ```
 
-#### Update()
+#### display.Update()
 Switches buffers and polls for events.
 ```cpp
 void Display::Update();
 ```
 
-#### IsClosed()
+#### display.IsClosed()
 Checks if the window is closed by the user.
 ```cpp
 bool Display::IsClosed();
@@ -107,13 +107,13 @@ Shader shader(std::string &filePath);
 
 ### Shader Methods
 
-#### Bind()
+#### shader.Bind()
 Binds the shader.
 ```cpp
 void Shader::Bind();
 ```
 
-#### Update()
+#### shader.Update()
 Updates the shader.
 ```cpp
 void Shader::Update();
