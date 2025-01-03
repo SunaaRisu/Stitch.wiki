@@ -1,21 +1,3 @@
-## Contents
-
-1. **[Windowing](#Windowing)**
-    - [Create Display](#Create-Display)
-    - [Methods](#Display-Methods)
-        - [Clear()]("#display.Clear()")
-        - [Update()]("#display.Update()")
-        - [IsClosed()]("#display.IsClosed()")
-2. **[Shader](#Shader)**
-    - [Create Shader](#Create-Shader)
-    - [Methods](#Shader-Methods)
-        - [Bind()]("#shader.Bind()")
-        - [Update()]("#shader.Update()")
-
-<br/>
-<hr style="border:2px solid gray; background-color: gray;">
-<br/>
-
 ## Windowing
 ```cpp
 #include "Stitch/Core/display.h"
