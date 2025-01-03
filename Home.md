@@ -1,6 +1,6 @@
 <br/>
 <p align="center">
-  <img align="center" width="200" src="https://private-user-images.githubusercontent.com/105628373/399468593-30e954de-3be7-4a18-a957-4bf8a7570023" />
+  <img align="center" width="200" src="https://github.com/user-attachments/assets/788d05fd-0a72-406a-8626-af60826cbb59" />
 
   <h1 align="center">Stitch</h1>
   <h3 align="center">"Game Engine"</h3>
