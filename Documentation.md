@@ -3,14 +3,14 @@
 1. **[Windowing](#Windowing)**
     - [Create Display](#Create-Display)
     - [Methods](#Display-Methods)
-        - [Clear()](#Display-Clear)
-        - [Update()](#Display-Update)
-        - [IsClosed()](#Display-IsClosed)
+        - [Clear()](#Clear)
+        - [Update()](#Update)
+        - [IsClosed()](#IsClosed)
 2. **[Shader](#Shader)**
     - [Create Shader](#Create-Shader)
     - [Methods](#Shader-Methods)
-        - [Bind()](#Shader-Bind)
-        - [Update()](#Shader-Update)
+        - [Bind()](#Bind)
+        - [Update()](#Update)
 
 <br/>
 <hr style="border:2px solid gray; background-color: gray;">
