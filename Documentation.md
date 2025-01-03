@@ -30,19 +30,19 @@ Display display(int width, int height, const char* title);
 
 ### Display Methods
 
-#### display.Clear()
+#### Clear()
 Clears the buffer of the display.
 ```cpp
 void Display::Clear(float red, float green, float blue, float alpha);
 ```
 
-#### display.Update()
+#### Update()
 Switches buffers and polls for events.
 ```cpp
 void Display::Update();
 ```
 
-#### display.IsClosed()
+#### IsClosed()
 Checks if the window is closed by the user.
 ```cpp
 bool Display::IsClosed();
@@ -89,13 +89,13 @@ Shader shader(std::string &filePath);
 
 ### Shader Methods
 
-#### shader.Bind()
+#### Bind()
 Binds the shader.
 ```cpp
 void Shader::Bind();
 ```
 
-#### shader.Update()
+#### Update()
 Updates the shader.
 ```cpp
 void Shader::Update();
