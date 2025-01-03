@@ -1,5 +1,24 @@
 <br/>
-<img style="border-radius: 50%; display: block; margin-left: auto; margin-right: auto;" src="https://github.com/user-attachments/assets/30e954de-3be7-4a18-a957-4bf8a7570023" alt="Stitch Logo" width="400"/>
+<p align="center">
+  <img align="center" width="200" src="Resources/Branding/Stitch_Logo.webp" />
+
+  <h1 align="center">Stitch</h1>
+  <h3 align="center">"Game Engine"</h3>
+</p>
+<br/>
+<br/>
+<br/>
+
+<!-- Badges -->
+<p align="center">
+  <a href="https://github.com/SunaaRisu/Stitch/issues">
+    <img src="https://img.shields.io/github/issues/SunaaRisu/Stitch?style=flat-square">
+  </a>
+
+  <a href="https://github.com/SunaaRisu/Stitch/pulls">
+    <img src="https://img.shields.io/github/issues-pr/SunaaRisu/Stitch?style=flat-square">
+  </a>
+</p>
 <br/>
 <br/>
 <br/>
