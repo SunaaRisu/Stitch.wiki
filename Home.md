@@ -4,7 +4,6 @@
   <br/>
   <br/>
   <h1 align="center">Stitch</h1>
-  <h3 align="center">"Game Engine"</h3>
 </p>
 <br/>
 <!-- Badges -->
