@@ -1,14 +1,12 @@
 <br/>
 <p align="center">
   <img align="center" width="200" src="https://github.com/user-attachments/assets/788d05fd-0a72-406a-8626-af60826cbb59" />
-
+  <br/>
+  <br/>
   <h1 align="center">Stitch</h1>
   <h3 align="center">"Game Engine"</h3>
 </p>
 <br/>
-<br/>
-<br/>
-
 <!-- Badges -->
 <p align="center">
   <a href="https://github.com/SunaaRisu/Stitch/issues">
@@ -19,8 +17,6 @@
     <img src="https://img.shields.io/github/issues-pr/SunaaRisu/Stitch?style=flat-square">
   </a>
 </p>
-<br/>
-<br/>
 <br/>
 <br/>
 
