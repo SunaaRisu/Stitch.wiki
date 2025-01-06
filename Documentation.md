@@ -1,6 +1,6 @@
 ## Windowing
 ```cpp
-#include "Stitch/Core/display.h"
+#include "Stitch/stitch.h"
 ```
 
 The Display Class is used to create and edit a window.
@@ -54,7 +54,7 @@ bool Display::IsClosed();
 
 ## Shader
 ```cpp
-#include "Stitch/Renderer/shader.h"
+#include "Stitch/stitch.h"
 ```
 
 The Shader Class is used to create and use shaders. To this point shaders with a .shader extension are used. This file needs to contain a Vertex Shader and a Fragment Shader. Each Shader is indicated by a #shader followed by the type of shader.

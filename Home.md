@@ -26,3 +26,11 @@ Stitch is a simple and VERY slowly growing "game engine" made by stitching toget
 This is my first time doing something like this and feedback is very welcome. :3
 
 If you want to use Stitch to do something with it, feel free to do so!!
+
+# Development and Techstack
+
+Stitch was developed and tested on Arch Linux. All other operating systems are not officially supported, but should compile as well, since no platform-specific code is used.
+
+If you encounter any errors, please create an issue or suggest a solution.
+
+Cmake is used as builder.
