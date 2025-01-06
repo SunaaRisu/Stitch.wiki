@@ -23,4 +23,4 @@
    ```
    <br/>
 
-Now you can start building your app. A good start would be a [Display](./Documentation.md#windowing).
+Now you can start building your app. A good start would be a [Display](./Documentation#windowing).
