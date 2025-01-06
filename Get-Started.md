@@ -16,7 +16,7 @@
    include_directories(Stitch/include)
    include_directories(Stitch/Stitch/vendor/glew-2.2.0/include)
 
-   add_executable(example src/main.cpp)
+   add_executable(example main.cpp)
    target_link_libraries(example stitch)
 
    set_property(TARGET example PROPERTY CXX_STANDARD 23)
