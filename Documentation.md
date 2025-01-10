@@ -100,3 +100,9 @@ Updates the shader.
 ```cpp
 void Shader::Update();
 ```
+
+#### GetUniformLocation()
+Returns the id of the searched uniform.
+```cpp
+int Shader::GetUniformLocation(const char* name)
+```
