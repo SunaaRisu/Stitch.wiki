@@ -3,7 +3,7 @@
    You need to clone it recursively. `git clone --recursive https://github.com/SunaaRisu/Stitch` <br/>
    If the repository was cloned non-recursively previously, use `git submodule update --init --recursive` to clone the necessary submodules. <br/><br/>
 
-2. Add Stitch to your Stitch to your Project and add `Stitch/include` to your include paths. <br/>
+2. Add Stitch to your Project and add `Stitch/include` to your include paths. <br/>
    Until I found a fix for this you also need to add `Stitch/Stitch/vendor/glew-2.2.0/include` to your include paths.
 
    In Cmake a simple setup might look something like this:

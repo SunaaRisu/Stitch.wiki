@@ -5,7 +5,7 @@
 
 The Display Class is used to create and edit a window.
 
-Example:
+Window Example:
 ```cpp
 #define WIDTH 1080
 #define HEIGHT 1080
@@ -95,6 +95,12 @@ Binds the shader.
 void Shader::Bind();
 ```
 
+#### Unbind()
+Unbinds the shader.
+```cpp
+void Shader::Unbind();
+```
+
 #### Update()
 Updates the shader.
 ```cpp
@@ -105,4 +111,105 @@ void Shader::Update();
 Returns the id of the searched uniform.
 ```cpp
 int Shader::GetUniformLocation(const char* name)
+```
+
+## VAO
+```cpp
+#include "Stitch/vao.h"
+```
+
+The VAO Class is used to create vertex buffer, vertex buffer layouts and vertex array objects. 
+
+VAO Example:
+```cpp
+// Vertices for a simple square
+float positions[] = {
+  -50.0f, -50.0f, 0.0f, 0.0f, // 0
+   50.0f, -50.0f, 1.0f, 0.0f, // 1
+   50.0f,  50.0f, 1.0f, 1.0f, // 2
+  -50.0f,  50.0f, 0.0f, 1.0   // 3
+};
+
+VertexBufferLayout layout;
+layout.Push<float>(2);
+layout.Push<float>(2);
+
+VertexArray va(positions, 4 * 4 * sizeof(float), layout);
+```
+
+### Create Vertex Buffer
+```cpp
+VertexBuffer vb(const void* data, unsigned int size);
+```
+
+### Vertex Buffer Methods
+
+#### Bind()
+Binds the Buffer.
+```cpp
+void VertexBuffer::Bind();
+```
+
+#### Unbind()
+Unbinds the Buffer.
+```cpp
+void VertexBuffer::Unbind();
+```
+
+### Create Vertex Buffer Layout
+```cpp
+VertexBufferLayout layout;
+```
+
+### Vertex Buffer Layout Methods
+
+#### GetElements()
+Returns a vector with the individual elements.
+```cpp
+std::vector<VertexBufferElements> VertexBufferLayout::GetElements();
+```
+
+#### GetStride()
+Returns the stride to the next Vertex.
+```cpp
+unsigned int VertexBufferLayout::GetStride();
+```
+
+#### Push()
+Pushes new elements into the layout.
+```cpp
+void VertexBufferLayout::Push<typename>(unsigned int count);
+```
+
+### Create Vertex Array
+```cpp
+VertexArray va(const VertexBuffer& vb, const VertexBufferLayout& layout);
+```
+It's also posible to create an empty Vertex Array and bind buffers later.
+```cpp
+VertexArray va;
+```
+Or you can create Vertex Array and Vertex Buffer in one go.
+```cpp
+VertexArray va(const void* data, unsigned int size, const VertexBufferLayout& layout);
+```
+
+### Vertex Array Methods
+
+#### AddBuffer()
+Binds a Vertex Buffer and a Layout to the Vertex Array.
+```cpp
+void VertexArray::AddBuffer(const VertexBuffer& vb, const VertexBufferLayout& layout);
+```
+
+#### Bind()
+Binds the Vertex Array.
+```cpp
+void VertexArray::Bind();
+```
+
+#### Unbind()
+Unbinds the Vertex Array.
+```cpp
+void VertexArray::Unbind();
 ```

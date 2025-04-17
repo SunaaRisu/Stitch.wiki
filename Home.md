@@ -21,7 +21,7 @@
 
 # Welcome to the Stitch Wiki!
 
-Stitch is a simple and VERY slowly growing "game engine" made by stitching together random code and hack solutions. :)
+Stitch is a simple and VERY slowly growing "game engine" made by stitching together random code and hacky solutions. :)
 
 This is my first time doing something like this and feedback is very welcome. :3
 
